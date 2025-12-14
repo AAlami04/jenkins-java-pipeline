@@ -23,7 +23,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>demo.Hello</mainClass>
+                            <mainClass>main.java.demo.Hello</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
